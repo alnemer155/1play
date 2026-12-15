@@ -10,9 +10,10 @@
 <body>
   <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="ثواني، الرئيسية"><span class="brand-mark">ث</span><span>ثواني<span class="brand-dot">.</span></span></a>
-    <span class="top-note"><span class="live-dot"></span> مزح خفيف.. على مسؤوليتك</span>
+    <a class="brand" href="#" aria-label="ثواني، الرئيسية"><span>ثواني<span class="brand-dot">.</span></span></a>
   </header>
+
+  <section class="recipient-screen" id="recipientScreen" hidden aria-live="polite"></section>
 
   <main>
     <section class="hero" id="builder">
@@ -63,7 +64,7 @@
   <div class="consent-overlay" id="consent" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
     <div class="consent-card"><div class="consent-symbol">ث</div><span class="mini-label">قبل لا نبدأ</span><h2 id="consentTitle">اتفقنا؟ ثواني بس.</h2><p>هذا الموقع للضحك والمزح فقط. كل الرسائل هنا خيالية، والمطور يخلي مسؤوليته عن أي استخدام للموقع أو زعل ينتج عنه. أرسلها بمحبة، وخذها بروح حلوة.</p><div class="consent-check"><span>✓</span> موافق، عارف إن الموضوع مزح</div><button class="primary-button" id="acceptConsent">إيه، يلا نبدأ <span>←</span></button><small>ما فيه شيء يستاهل الزعل 🤍</small></div>
   </div>
-  <div class="toast" id="toast" role="status"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastText"></span><button id="closeToast" type="button" aria-label="إغلاق">تمام</button></div>
   <script src="app.js"></script>
 </body>
 </html>
