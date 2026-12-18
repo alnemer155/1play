@@ -45,7 +45,15 @@
           <div class="preview-head"><span>معاينة سريعة</span><span class="preview-live"><i></i> مباشر</span></div>
           <div class="preview-paper"><div class="paper-stamp">سريّ للغاية</div><div class="paper-emoji" id="previewEmoji">👀</div><p id="previewText">اختر صفة وقالب، وخلك جاهز للضحكة.</p><div class="paper-sign">— واحد يعرفك</div></div>
           <div class="preview-foot"><span class="lock">⌁</span> الرابط ما يكشف مين أرسله</div>
-          <button class="primary-button" id="makeLink" disabled>سوّ لي الرابط <span>←</span></button>
+          <div class="send-composer">
+            <span class="voice-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-4 0h8"></path></svg>
+            </span>
+            <input id="messageNote" type="text" maxlength="200" placeholder="اكتب كلمة من عندك…" aria-label="رسالة اختيارية للمستلم" />
+            <button class="send-button" id="makeLink" type="button" aria-label="إنشاء رابط وإرساله" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg>
+            </button>
+          </div>
           <p class="button-hint" id="buttonHint">اختر صفة وقالب عشان نبدأ</p>
         </aside>
       </div>
